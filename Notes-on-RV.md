@@ -1,3 +1,7 @@
+# Ideas
+
+- Use small shop-vac with 3d printed adapter to create floor-board dust pan that vacs up
+
 # IOT
 
 - Cameras
