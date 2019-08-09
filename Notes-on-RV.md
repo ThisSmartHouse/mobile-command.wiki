@@ -82,7 +82,7 @@
 
 ## 12V System
 
-- Battery bank of 12V power (deep cycle)
+- Battery bank of 12V power (deep cycle) (https://www.ohmmu.com/product-page/group-31-deep-cycle-advanced-lithium-12v)
 - Solar Panels
 
 ### Charging 12V System
