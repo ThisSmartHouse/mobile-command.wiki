@@ -124,6 +124,21 @@ With this in mind I broke off these general-purpose outlets into a subpanel that
 
 What happens is this: When the main breaker box doesn't have power (no shore power at all, generator not running), the 110V relay is closed. When it's closed, it allows the general-purpose subpanel to be powered by the inverter. Then, when the main breaker panel gets power (because I plugged into shore power for example), it activates that 110V relay, disconnects the inverter from the general subpanel and connects it instead to the main breaker panel. This way the general purpose outlets always have power -- either from the inverter when off the grid or shore power when not.
 
+#### Controlling the Inverter Remotely
+
+I use a Cobra 1500W Inverter that has a RJ-45 jack that allows you to hook up a "remote control" to turn it on and off. Here is the pinout of that jack for future reference and potential IoT integration:
+
+Pin 1 is the bottom most pin with the pin-side of the RJ-45 jack facing UP, Pin 6 is the top pin.
+
+- Pin 1: Unused
+- Pin 2: LED indicator 
+- Pin 3: Momentary Contact Normally Open Switch Pin
+- Pin 4: LED indicator 
+- Pin 5: Momentary Contact Normally Open Switch Pin
+- Pin 6: Unused
+
+For the pins with the same description they are the +/- leads for that particular function. I.e. you short briefly 3 and 5 together to turn on/off the inverter which is indicated by the signal / LED on pins 2/4
+
 ### Generator Service
 
 The generator basically feeds directly into the main breaker panel in a similar way to the 30A 1-phase service. My generator is 2phase service, but they don't provide the same amps on both phases (20A and 30A) so I wired it in the way that makes the most sense for how things are used: The 30A service powers the circuits that have the fridge, general purpose, battery charging, and AC while the 20A service powers the cooking appliances (stovetop, oven). The generator has built-in breakers to make sure we don't overload it, and it shouldn't be a problem as long as we pay attention to what we use at the same time on generator power.
