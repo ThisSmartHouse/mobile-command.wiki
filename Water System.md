@@ -52,3 +52,4 @@ When connecting to shore water, a off-the shelf heated shore water line ensures 
 
 I have installed a 12V water compartment heater designed to just keep the temperature of the compartment above freezing. This is complemented by a temperature sensor within the compartment to ensure that's the case.
 
+****
