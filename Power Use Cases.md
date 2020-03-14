@@ -1,4 +1,4 @@
-# Power Use Cases
+# 12V Power Use Cases
 
 In trying to figure out my power needs, which directly impacted how challenging and costly the RV's power system was going to be, I created a list of various use-cases to get some sort of idea how much power at any given time I would be using and where so that I could properly size my power system. Specifically I was interested in a boondocking scenario where I wasn't connected to shore power and had to rely on my battery bank and possibly the solar PV panels.
 
@@ -31,9 +31,17 @@ My MBP Charge adapter is rated at 87W, or 7.25A. A decent sized monitor I had la
 
 So sitting at the desk, I would expect a maximum of roughly 11A
 
+### WiFi
+
+Eventually I hope to install a ToGo Roadlink WiFi system on the roof. Reports say it draws about 12W (1A) of power, which is great.
+
 ## Taking a Shower
 
 Taking a shower really just requires the water pump to be working, which looking around online seems to be about 90W or 7.5A. I guess you could include one light as well for 25W to bring it up to a maximum of 9.5A
+
+That's when it's not cold outside. When it's freezing outside we need to keep the water itself from freezing as well. A 12V 150W water compartment heater (12.5A) will be installed to keep the water compartment above freezing. In addition, I plan on eventually installing a heater pad for the tank itself that consumes 65W (5.5A).
+
+So in the summer it's 9.5A to take a shower, but in the winter it could be 27.5A!
 
 ## Making something to eat
 
@@ -89,3 +97,4 @@ Round to 100A / 1200W Maximum for wire sizing
 - Dedicated Computer Powerpole (87W / 7.25A - make 10A)
 
 
+ 

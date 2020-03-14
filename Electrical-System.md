@@ -105,6 +105,10 @@ With this in mind, I based my design around the best service I could (2 phase 50
 
 Forgetting about the other options for a moment and just looking at the 110V 2-phase configuration, what I have is that feed first goes into an automatic transfer switch (that can switch between it, and shore power automatically), which then feeds two separate 110V/50A breaker setups. Each "major" electrical system / device is given it's own breaker (i.e. Fridge, Over, Stove, Washer, AC, etc) and then I have a single breaker for "General Purpose" devices which feeds into a separate sub-panel/group of breakers (more on that in a minute)
 
+This will be set up as a Multi-Wire Branch Circuit in all cases, sharing a common ground with the "main" panel of breakers:
+
+[Multi-Wire Branch Circuit Wiring](http://www.electrical101.com/multiwire-branch-circuit.html)
+
 
 ### 1-phase 30A Service
 
@@ -114,7 +118,7 @@ Since that 30A service is fused at 30A (while the downstream panel is fused with
 
 ### 1-phase 15A service
 
-The 1-phase 15A service is basically just a pigtail feeding into the 30A service and is not intended to power the RV in any useful way beyond possibly charging the batteries. An inline fuse in the power cable prevents me from drawing power power than these standard electrical cords can handle.
+The 1-phase 15A service is basically just a pigtail feeding into the 30A service and is not intended to power the RV in any particularly useful way beyond possibly charging the batteries. An inline fuse in the power cable prevents me from drawing power power than these standard electrical cords can handle.
 
 ### Inverter Service
 
